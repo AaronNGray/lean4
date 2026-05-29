@@ -242,6 +242,30 @@ VERSO_WEB_COMPONENTS = ReleaseRepo(
 _register(VERSO_WEB_COMPONENTS)
 
 
+# To create a new release, open a PR into `main`. In it, bump the toolchain and
+# all dependencies.
+#
+# Once the release PR is merged, tag the resulting commit with the lean version.
+VERSO_SLIDES = ReleaseRepo(
+    github=("leanprover", "verso-slides"),
+    release_tag="lean",
+    strong_deps=[VERSO],
+)
+_register(VERSO_SLIDES)
+
+
+# To create a new release, open a PR into `main`. In it, bump the toolchain and
+# all dependencies.
+#
+# Once the release PR is merged, tag the resulting commit with the lean version.
+VERSO_TEMPLATES = ReleaseRepo(
+    github=("leanprover", "verso-templates"),
+    release_tag="lean",
+    strong_deps=[VERSO, VERSO_SLIDES],
+)
+_register(VERSO_TEMPLATES)
+
+
 # To bump the toolchain, open a PR into `main`. In it, bump the toolchain and
 # all dependencies.
 #
