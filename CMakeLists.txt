@@ -1,4 +1,6 @@
 cmake_minimum_required(VERSION 3.21)
+set(CMAKE_CXX_STANDARD 20)
+
 include(ExternalProject)
 include(FetchContent)
 
@@ -129,11 +131,24 @@ if(NOT CMAKE_SYSTEM_NAME MATCHES "Emscripten")
       ${CMAKE_BINARY_DIR}/leantar/leantar-${LEANTAR_VERSION}-${LEANTAR_TARGET}/leantar${CMAKE_EXECUTABLE_SUFFIX}
     )
     if(NOT EXISTS "${LEANTAR}")
+
+      file(READ "${PROJECT_SOURCE_DIR}/hashes.json" HASHES_JSON)
+
+      string(JSON LEANTAR_SHA512 ERROR_VARIABLE JSON_ERROR
+        GET "${HASHES_JSON}"
+        "Kha" "leangz" "${LEANTAR_VERSION}" "${LEANTAR_TARGET_ARCH}" "${LEANTAR_TARGET_OS}" "sha512"
+      )
+
+      if(JSON_ERROR)
+        message(FATAL_ERROR "Failed to extract SHA512 from hashes.json: ${JSON_ERROR}")
+      endif()
+
       file(
         DOWNLOAD
           https://github.com/Kha/leangz/releases/download/${LEANTAR_VERSION}/leantar-${LEANTAR_VERSION}-${LEANTAR_TARGET}${LEANTAR_ARCHIVE_SUFFIX}
         ${CMAKE_BINARY_DIR}/leantar${LEANTAR_ARCHIVE_SUFFIX}
         STATUS LEANTAR_DOWNLOAD_STATUS
+        EXPECTED_HASH SHA512=${LEANTAR_SHA512}
       )
       list(GET LEANTAR_DOWNLOAD_STATUS 0 LEANTAR_DOWNLOAD_CODE)
       if(NOT LEANTAR_DOWNLOAD_CODE EQUAL 0)

@@ -1,0 +1,37 @@
+{
+  "Kha": {
+    "leangz": {
+      "v0.1.22-pre2": {
+        "aarch64": {
+          "apple-darwin": {
+            "filename": "leantar-v0.1.22-pre2-aarch64-apple-darwin.tar.gz",
+            "url": "https://github.com/Kha/leangz/releases/download/v0.1.22-pre2/leantar-v0.1.22-pre2-aarch64-apple-darwin.tar.gz",
+            "sha512": "000e139381e32ed64c41589aab974aef1bef3feed9b7f845a74926be16171a147dc63e372cc61452c5d81364b8e1f3d2c5c47f73ef508fdb92f45fc90a2a9811"
+          },
+          "unknown-linux-musl": {
+            "filename": "leantar-v0.1.22-pre2-aarch64-unknown-linux-musl.tar.gz",
+            "url": "https://github.com/Kha/leangz/releases/download/v0.1.22-pre2/leantar-v0.1.22-pre2-aarch64-unknown-linux-musl.tar.gz",
+            "sha512": "959fa0728cf86acf7c7105adaa905c6819902d1bac344dd1ad8b5f77e0081f8a381e8ec8124bf70e43a4b7cd2be711f54d1afe9a37d73c61e45c328611c09e76"
+          }
+        },
+        "x86_64": {
+          "apple-darwin": {
+            "filename": "leantar-v0.1.22-pre2-x86_64-apple-darwin.tar.gz",
+            "url": "https://github.com/Kha/leangz/releases/download/v0.1.22-pre2/leantar-v0.1.22-pre2-x86_64-apple-darwin.tar.gz",
+            "sha512": "87181a338a4d1b286b3db514fff7f1355cb6129034477a2b010b829853e61995b415d8e7bfb6daf57055737c7f3c2ff937122c46ef739f8c13647166ffd14b42"
+          },
+          "unknown-linux-musl": {
+            "filename": "leantar-v0.1.22-pre2-x86_64-unknown-linux-musl.tar.gz",
+            "url": "https://github.com/Kha/leangz/releases/download/v0.1.22-pre2/leantar-v0.1.22-pre2-x86_64-unknown-linux-musl.tar.gz",
+            "sha512": "94410cfba767736bcf787405401bc91d152a67868ab29cc612e36c68dcba1679b1e1bfbd014f0308f379258b3927b010ff2564071c188ffe80c2d2e374064f7a"
+          },
+          "pc-windows-msvc": {
+            "filename": "leantar-v0.1.22-pre2-x86_64-pc-windows-msvc.zip",
+            "url": "https://github.com/Kha/leangz/releases/download/v0.1.22-pre2/leantar-v0.1.22-pre2-x86_64-pc-windows-msvc.zip",
+            "sha512": "0062277e709e44d7093a3fa2547688655d2c35e1b58f8a9ad22d5f1d6490161c2af822ddfaba791b4b5386c8e29acf1077a09398a1ae89ad2e2c253ad6932e5c"
+          }
+        }
+      }
+    }
+  }
+}
